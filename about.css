@@ -1,0 +1,35 @@
+*{
+
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.main{
+    width: 100%;
+    background-image: url(image-projects/bg-image6.jpeg);
+    background-size:cover;
+    display: flex;
+    flex-direction: column;
+    color: white;   
+}
+.banner{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.my-navbar{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-shadow: 5px 5px #0d1115;
+    
+}
+.nav-link{
+color: rgb(240, 240, 13)
+}
+.nav-link:hover{
+    background-color: rgb(0, 0, 0);
+   color: rgb(231, 15, 231);
+}
+.banner{
+    display: flex;
+    flex-direction: column;
+}
